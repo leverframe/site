@@ -254,6 +254,13 @@ section {
   flex-wrap: wrap;
 }
 
+.npx-hint {
+  margin-top: 0.75rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--steel-dim);
+}
+
 .btn {
   display: inline-block;
   font-size: 0.72rem;
